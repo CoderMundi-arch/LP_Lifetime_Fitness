@@ -15,7 +15,7 @@
 <meta property="og:url" content="https://codermundi-arch.github.io/LP_Lifetime_Fitness/">
 <meta property="og:image" content="https://codermundi-arch.github.io/LP_Lifetime_Fitness/Academia%20industrial%20moderna%20em%20luz%20natural.png">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ExerciseGym","name":"Academia Life Willdias","url":"https://codermundi-arch.github.io/LP_Lifetime_Fitness/","telephone":"+55-66-98412-6531","address":{"@type":"PostalAddress","addressLocality":"Paranatinga","addressRegion":"MT","addressCountry":"BR"},"sameAs":["https://www.instagram.com/academialife_willdias/"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ExerciseGym","name":"Academia Life Willdias","url":"https://codermundi-arch.github.io/LP_Lifetime_Fitness/","telephone":"+55-66-98412-6531","address":{"@type":"PostalAddress","addressLocality":"Paranatinga","addressRegion":"MT","addressCountry":"BR"},"priceRange":"R$ 100-R$ 120","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"05:00","closes":"09:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"15:00","closes":"22:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"06:00","closes":"08:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"16:00","closes":"18:00"}],"sameAs":["https://www.instagram.com/academialife_willdias/"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@500;600;700;800&display=swap" rel="stylesheet">
@@ -190,6 +190,56 @@ footer{border-top:1px solid var(--line);padding:64px 0 28px;background:#0a0a09}
   html{scroll-behavior:auto}*{animation:none!important;transition:none!important}
   .reveal{opacity:1;transform:none}
 }
+
+/* Modalidades, planos, horários e localização */
+.mod-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.mod-card{background:var(--panel);border:1px solid var(--line);padding:34px 28px 40px;min-height:280px;display:flex;flex-direction:column;transition:.2s}
+.mod-card:hover{border-color:var(--red);transform:translateY(-4px)}
+.mod-card .feature-num{margin-bottom:auto}
+.mod-card h3{margin:48px 0 12px;font-size:34px}
+.mod-card p{color:var(--muted);font-size:14px}
+.mod-note{margin-top:18px;border:1px solid var(--line);background:var(--panel2);padding:22px 26px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.mod-note strong{font-family:var(--display);font-size:26px;font-weight:400;text-transform:uppercase}
+.mod-note p{color:var(--muted);font-size:14px;max-width:620px}
+.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;align-items:stretch}
+.price-card{background:var(--panel);border:1px solid var(--line);padding:38px 34px;display:flex;flex-direction:column;position:relative}
+.price-card.featured{background:var(--red);border-color:var(--red);color:#fff;transform:translateY(-14px)}
+.price-badge{position:absolute;top:-15px;left:34px;background:#fff;color:#111;padding:7px 12px;font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+.price-name{font-family:var(--display);font-size:34px;text-transform:uppercase}
+.price-desc{color:var(--muted);font-size:14px;margin:12px 0 28px;min-height:46px}
+.featured .price-desc{color:#ffdfe0}
+.price{display:flex;align-items:flex-end;gap:8px;line-height:1}
+.price small{font-size:14px;font-weight:800;margin-bottom:12px}
+.price strong{font-family:var(--display);font-size:76px;font-weight:400;line-height:.9}
+.price span{color:var(--muted);font-size:13px;font-weight:700;margin-bottom:10px}
+.featured .price span{color:#ffdfe0}
+.price-list{display:grid;gap:12px;margin:30px 0 36px;font-size:14px;font-weight:700}
+.price-list span:before{content:'✓ ';color:var(--red2);font-weight:800}
+.featured .price-list span:before{color:#fff}
+.price-card .btn{margin-top:auto;width:100%}
+.plans-note{margin-top:26px;color:var(--muted);font-size:14px;text-align:center}
+.info-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.info-card{background:var(--paper);color:#111;padding:44px}
+.info-card.dark{background:var(--panel);color:var(--paper);border:1px solid var(--line)}
+.info-card h3{margin-bottom:28px}
+.hours{display:grid}
+.hours div{display:flex;justify-content:space-between;gap:24px;padding:17px 0;border-top:2px solid #111;font-size:15px}
+.hours b{white-space:nowrap}
+.hours span{text-align:right;color:#4d4941;font-weight:700}
+.address-big{font-family:var(--display);font-size:clamp(38px,4vw,58px);line-height:1;text-transform:uppercase}
+.info-card.dark p{color:var(--muted);margin:20px 0 30px;max-width:480px}
+@media(max-width:1000px){
+  .mod-grid{grid-template-columns:1fr 1fr}
+  .price-grid{grid-template-columns:1fr}
+  .price-card.featured{transform:none}
+  .info-grid{grid-template-columns:1fr}
+}
+@media(max-width:760px){
+  .mod-grid{grid-template-columns:1fr}
+  .mod-card{min-height:0}.mod-card h3{margin-top:34px}
+  .info-card{padding:32px 26px}
+  .hours div{display:block}.hours span{display:block;text-align:left;margin-top:4px}
+}
 </style>
 </head>
 <body>
@@ -201,9 +251,9 @@ footer{border-top:1px solid var(--line);padding:64px 0 28px;background:#0a0a09}
     </a>
     <nav class="links" id="navlinks" aria-label="Menu principal">
       <a href="#sobre">Sobre</a>
-      <a href="#estrutura">Estrutura</a>
-      <a href="#comecar">Como começar</a>
+      <a href="#modalidades">Modalidades</a>
       <a href="#planos">Planos</a>
+      <a href="#horarios">Horários</a>
       <a href="#duvidas">Dúvidas</a>
     </nav>
     <a class="btn" href="https://wa.me/5566984126531?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Life%20Willdias.%20Quero%20conhecer%20os%20planos%20da%20academia." target="_blank" rel="noopener">Quero treinar</a>
@@ -291,7 +341,30 @@ footer{border-top:1px solid var(--line);padding:64px 0 28px;background:#0a0a09}
     </div>
   </section>
 
-  <section class="section" id="comecar">
+  <section class="section" id="modalidades" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <div class="eyebrow">Modalidades</div>
+          <h2>Treine do<br><span class="accent">seu jeito.</span></h2>
+        </div>
+        <p>Musculação, cardio, peso livre e funcional em uma estrutura pensada para diferentes objetivos e níveis de condicionamento.</p>
+      </div>
+      <div class="mod-grid">
+        <article class="mod-card reveal"><span class="feature-num">01</span><h3>Musculação</h3><p>Equipamentos modernos para todos os grupos musculares.</p></article>
+        <article class="mod-card reveal"><span class="feature-num">02</span><h3>Cardio</h3><p>Esteiras e equipamentos para treino cardiovascular.</p></article>
+        <article class="mod-card reveal"><span class="feature-num">03</span><h3>Peso livre</h3><p>Halteres, barras e anilhas para treino livre.</p></article>
+        <article class="mod-card reveal"><span class="feature-num">04</span><h3>Funcional</h3><p>Área para treino funcional e mobilidade.</p></article>
+      </div>
+      <div class="mod-note reveal">
+        <strong>Personal trainer + avaliação física</strong>
+        <p>Quer acompanhamento individual ou avaliar seu ponto de partida? Fale com a recepção e consulte condições e disponibilidade.</p>
+        <a class="btn ghost" href="https://wa.me/5566984126531?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Life%20Willdias.%20Quero%20saber%20sobre%20personal%20trainer%20e%20avalia%C3%A7%C3%A3o%20f%C3%ADsica." target="_blank" rel="noopener">Consultar</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="comecar" style="padding-top:0">
     <div class="wrap">
       <div class="section-head reveal">
         <div>
@@ -322,21 +395,82 @@ footer{border-top:1px solid var(--line);padding:64px 0 28px;background:#0a0a09}
 
   <section class="section" id="planos" style="padding-top:0">
     <div class="wrap">
-      <div class="plans-panel reveal">
-        <div class="plans-copy">
-          <div class="eyebrow">Planos e matrículas</div>
-          <h2>Seu próximo passo começa agora.</h2>
-          <p>Quer começar a treinar? Converse com nossa recepção para conhecer os planos disponíveis, valores e condições de matrícula.</p>
+      <div class="section-head reveal">
+        <div>
+          <div class="eyebrow">Planos e valores</div>
+          <h2>Invista na<br><span class="accent">sua saúde.</span></h2>
         </div>
-        <div class="plan-side">
-          <h3>Encontre seu plano</h3>
-          <div class="plan-checks">
-            <span>Valores e condições atualizados</span>
-            <span>Orientação para quem está começando</span>
-            <span>Atendimento direto da recepção</span>
+        <p>Planos flexíveis para todos os objetivos. Sem taxas escondidas, sem complicação. Escolha o seu e chame a recepção.</p>
+      </div>
+      <div class="price-grid">
+        <article class="price-card reveal">
+          <div class="price-name">Mensal</div>
+          <p class="price-desc">Ideal para quem quer começar sem compromisso de longo prazo.</p>
+          <div class="price"><small>R$</small><strong>120</strong><span>/mês</span></div>
+          <div class="price-list">
+            <span>Acesso completo à academia</span>
+            <span>Todos os equipamentos</span>
+            <span>Horário livre</span>
           </div>
-          <a class="btn" href="https://wa.me/5566984126531?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Life%20Willdias.%20Quero%20saber%20sobre%20os%20planos%20e%20valores%20da%20academia." target="_blank" rel="noopener">Consultar planos no WhatsApp</a>
+          <a class="btn ghost" href="https://wa.me/5566984126531?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Life%20Willdias.%20Quero%20o%20Plano%20Mensal%20de%20R%24%20120%2Fm%C3%AAs." target="_blank" rel="noopener">Quero o Mensal</a>
+        </article>
+        <article class="price-card featured reveal">
+          <span class="price-badge">Mais popular</span>
+          <div class="price-name">Duo</div>
+          <p class="price-desc">Treine com um amigo e economizem juntos: R$ 200/mês para os dois.</p>
+          <div class="price"><small>R$</small><strong>100</strong><span>/pessoa/mês</span></div>
+          <div class="price-list">
+            <span>Acesso completo para 2 pessoas</span>
+            <span>Todos os equipamentos</span>
+            <span>Horário livre</span>
+            <span>Economia de R$ 40/mês</span>
+          </div>
+          <a class="btn dark" href="https://wa.me/5566984126531?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Life%20Willdias.%20Quero%20o%20Plano%20Duo%20de%20R%24%20100%20por%20pessoa%2Fm%C3%AAs." target="_blank" rel="noopener">Quero o Duo</a>
+        </article>
+        <article class="price-card reveal">
+          <div class="price-name">Semestral</div>
+          <p class="price-desc">Compromisso de 6 meses com o melhor custo-benefício para você.</p>
+          <div class="price"><small>R$</small><strong>100</strong><span>/mês</span></div>
+          <div class="price-list">
+            <span>Acesso completo à academia</span>
+            <span>Todos os equipamentos</span>
+            <span>Horário livre</span>
+            <span>Melhor custo-benefício</span>
+          </div>
+          <a class="btn ghost" href="https://wa.me/5566984126531?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Life%20Willdias.%20Quero%20o%20Plano%20Semestral%20de%20R%24%20100%2Fm%C3%AAs." target="_blank" rel="noopener">Quero o Semestral</a>
+        </article>
+      </div>
+      <p class="plans-note">Dúvidas sobre os planos? Fale com a nossa equipe pelo WhatsApp e encontre a melhor opção para você.</p>
+    </div>
+  </section>
+
+  <section class="section" id="horarios" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <div class="eyebrow">Horários e localização</div>
+          <h2>Quando e onde<br><span class="accent">treinar.</span></h2>
         </div>
+        <p>Confira os horários de funcionamento e venha conhecer nossa estrutura pessoalmente.</p>
+      </div>
+      <div class="info-grid">
+        <article class="info-card reveal">
+          <h3>Horário de funcionamento</h3>
+          <div class="hours">
+            <div><b>Segunda a sexta</b><span>05:00–09:00 · 15:00–22:00</span></div>
+            <div><b>Sábado</b><span>06:00–08:00 · 16:00–18:00</span></div>
+            <div><b>Domingo</b><span>Fechado</span></div>
+          </div>
+        </article>
+        <article class="info-card dark reveal">
+          <h3>Localização</h3>
+          <div class="address-big">Paranatinga – MT<br><span class="accent">Próximo ao Bahrein</span></div>
+          <p>Agende uma visita pelo WhatsApp e venha conhecer nossa estrutura completa pessoalmente.</p>
+          <div style="display:flex;gap:12px;flex-wrap:wrap">
+            <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Academia+Life+Willdias+Paranatinga+MT" target="_blank" rel="noopener">Como chegar</a>
+            <a class="btn ghost" href="https://wa.me/5566984126531?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Life%20Willdias.%20Quero%20agendar%20uma%20visita%20%C3%A0%20academia." target="_blank" rel="noopener">Agendar visita</a>
+          </div>
+        </article>
       </div>
     </div>
   </section>
@@ -357,11 +491,11 @@ footer{border-top:1px solid var(--line);padding:64px 0 28px;background:#0a0a09}
         </details>
         <details>
           <summary>Quais são os planos e valores?</summary>
-          <p>Os planos, valores e condições de matrícula são informados pela recepção no WhatsApp, sempre com as condições atuais.</p>
+          <p>Mensal por R$ 120/mês, Duo por R$ 100 por pessoa/mês e Semestral por R$ 100/mês. Todos com acesso completo, todos os equipamentos e horário livre.</p>
         </details>
         <details>
-          <summary>Onde fica a academia?</summary>
-          <p>Em Paranatinga, Mato Grosso, próximo ao Bahrein. Chame a recepção para confirmar a localização e combinar sua visita.</p>
+          <summary>Onde fica e quais são os horários?</summary>
+          <p>Em Paranatinga, Mato Grosso, próximo ao Bahrein. Segunda a sexta, das 05:00 às 09:00 e das 15:00 às 22:00. Sábado, das 06:00 às 08:00 e das 16:00 às 18:00. Domingo, fechado.</p>
         </details>
         <details>
           <summary>Como faço minha matrícula?</summary>
@@ -395,8 +529,8 @@ footer{border-top:1px solid var(--line);padding:64px 0 28px;background:#0a0a09}
         <h4>Navegação</h4>
         <div class="footer-list">
           <a href="#sobre">Sobre</a>
-          <a href="#estrutura">Estrutura</a>
-          <a href="#comecar">Como começar</a>
+          <a href="#modalidades">Modalidades</a>
+          <a href="#horarios">Horários</a>
           <a href="#planos">Planos</a>
           <a href="#duvidas">Dúvidas</a>
         </div>
